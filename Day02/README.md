@@ -1,4 +1,4 @@
-Day 02 - Customer Transaction Management System
+﻿Day 02 - Customer Transaction Management System
 
 Mungara Sai Harish | Backend Engineering | 15-12-2026
 
@@ -16,3 +16,4 @@ java -jar target/customer-transaction-app-1.0.0-SNAPSHOT.jar
 
 Tests
 All 68 JUnit tests passed locally. View the successful GitHub Actions run.
+
