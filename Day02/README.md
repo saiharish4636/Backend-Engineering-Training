@@ -1,6 +1,5 @@
 # Day 02 - Customer Transaction Management System
-
-Lakshman Kumar Reddy | Backend Engineering | 15-12-2026
+Mungara Sai Harish | Backend Engineering | 15-12-2026
 
 This Java 21 console app starts empty. Enter your own customers and transactions in the Run console. The app calculates totals from the entries in the current session. All records are cleared when you exit.
 
