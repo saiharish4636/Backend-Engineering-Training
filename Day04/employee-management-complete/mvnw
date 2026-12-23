@@ -1,0 +1,12 @@
+#!/bin/sh
+# Lightweight Unix launcher matching the included Windows Maven bootstrap.
+VERSION=3.9.11
+BASE="${HOME}/.m2/employee-management-maven"
+MAVEN_HOME="${BASE}/apache-maven-${VERSION}"
+if [ ! -x "${MAVEN_HOME}/bin/mvn" ]; then
+  mkdir -p "${BASE}" || exit 1
+  ARCHIVE="${BASE}/apache-maven-${VERSION}-bin.tar.gz"
+  curl -fL "https://archive.apache.org/dist/maven/maven-3/${VERSION}/binaries/apache-maven-${VERSION}-bin.tar.gz" -o "${ARCHIVE}" || exit 1
+  tar -xzf "${ARCHIVE}" -C "${BASE}" || exit 1
+fi
+exec "${MAVEN_HOME}/bin/mvn" "$@"
